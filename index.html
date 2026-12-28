@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ксения Бектимирова — продуктовый дизайнер</title>
 <meta name="description" content="Проектирую инструменты для совместной работы. Проекты в Ростелекоме, Метрикане и на хакатонах.">
-<link rel="stylesheet" href="style.css?v=fixed1">
+<link rel="stylesheet" href="style.css?v=cases1">
 </head>
 <body id="top">
 <svg aria-hidden="true" width="0" height="0" style="position:absolute">
@@ -45,16 +45,29 @@
 </section>
 <nav aria-label="Проекты"><a href="#product">Продукт</a><a href="#hackathons">Хакатоны</a></nav>
 <section id="product" aria-label="Продукт">
-<article class="card spektr">
+<article class="card migration">
 <div class="origin"><img src="rt.webp" alt=""><strong>Ростелеком</strong>Продуктовый дизайнер<small>Июнь 2024 — сейчас</small></div>
-<a class="panel" href="https://buildin.ai/share/510a3555-1c96-49e6-bd01-6022c1c13829"><div class="preview" aria-hidden="true"></div>
-<div class="caption"><h2>Шрифты в «Спектре»</h2>
-<p>Раньше за каждым новым шрифтом приходилось обращаться к разработчикам. Я спроектировала загрузку шрифтов в библиотеку команды. Теперь дизайнеры добавляют их сами.</p></div></a></article>
+<div class="work">
+<a class="panel" href="#migration" aria-haspopup="dialog">
+<div class="preview" aria-hidden="true">
+  <div class="file-stack"><span>Pixso</span><i></i></div>
+  <svg viewBox="0 0 80 80"><path d="M16 40H64M44 20l20 20-20 20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="file-stack"><span>Спектр</span><i></i></div>
+</div>
+<div class="caption"><h2>Плагин для переноса макетов из Pixso в «Спектр»</h2>
+<p>После импорта на восстановление макета могло уйти до двух недель. Я разработала плагин, с которым подготовка и перенос файла занимают около 20 минут.</p></div></a>
+<a class="panel spektr" href="#libraries" aria-haspopup="dialog"><div class="preview" aria-hidden="true"></div>
+<div class="caption"><h2>Библиотеки ресурсов в «Спектре»</h2>
+<p>Проектировала, как найти нужную библиотеку в большой дизайн-системе и добавить шрифты для всей команды. Теперь дизайнеры загружают шрифты сами, без помощи разработчиков.</p></div></a>
+</div></article>
 <article class="card metrikana">
 <div class="origin"><img src="mt.webp" alt=""><strong>Метрикана</strong>UX/UI-дизайнер<small>Июль — декабрь 2023</small></div>
-<a class="panel" href="https://buildin.ai/f3dac160-90aa-4162-ac1c-147dac759b4b"><div class="preview" aria-hidden="true"></div>
-<div class="caption"><h2>Сайт для клиента агентства</h2>
-<p>Разработала дизайн сайта для клиента UX-агентства «Метрикана». Заказчик выбрал мой вариант, и мы вместе с командой сверстали сайт на WordPress.</p></div></a></article>
+<a class="panel" href="#dating" aria-haspopup="dialog"><div class="preview" aria-hidden="true">
+  <div class="profile-art"></div><div class="profile-art"></div>
+  <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 55C27 50 5 36 5 21A14 14 0 0 1 32 16A14 14 0 0 1 59 21C59 36 37 50 32 55Z"/></svg>
+</div>
+<div class="caption"><h2>Исследование сервиса знакомств</h2>
+<p>Провела конкурентный анализ для сайта знакомств.</p></div></a></article>
 </section>
 <section id="hackathons" aria-label="Хакатоны">
 <article class="card market">
@@ -68,6 +81,47 @@
 </section>
 </main>
 <footer>© Ксения Бектимирова, 2026 <a href="mailto:ksenia.bektimirova@yandex.ru">ksenia.bektimirova@yandex.ru</a></footer>
+<dialog id="migration" aria-labelledby="migration-title">
+<form method="dialog"><button aria-label="Закрыть">×</button></form>
+<small>Ростелеком · Спектр</small>
+<h2 id="migration-title">Из Pixso в «Спектр» за 20 минут</h2>
+<p>«Спектр» открывал файлы из Pixso, но часть макета при импорте менялась. Коллегам приходилось вручную восстанавливать слои. В сложных файлах это могло занимать до двух недель.</p>
+<h3>Подготовка до импорта</h3>
+<p>Я разработала с помощью ИИ плагин для Pixso. Он создаёт копии страниц и адаптирует слои для переноса. Исходные страницы остаются без изменений.</p>
+<p>Дизайнер копирует обработанные слои в новый файл, экспортирует его из Pixso и открывает в «Спектре».</p>
+<h3>Что изменилось</h3>
+<p>Весь процесс занимает около 20 минут. Обычно с макетом можно сразу работать. Иногда нужны небольшие правки, их объём зависит от файла.</p>
+</dialog>
+<dialog id="libraries" aria-labelledby="libraries-title">
+<form method="dialog"><button aria-label="Закрыть">×</button></form>
+<small>Ростелеком · Спектр</small>
+<h2 id="libraries-title">Библиотеки ресурсов</h2>
+<h3>Как найти нужную библиотеку</h3>
+<p>У файлов в «Спектре» есть ограничение по размеру. Поэтому команды делят большие дизайн-системы на несколько библиотек. Я прорабатывала сценарий поиска, чтобы дизайнер мог быстро выбрать нужную библиотеку из длинного списка.</p>
+<h3>Как добавить шрифт для всей команды</h3>
+<p>Раньше каждый новый шрифт загружали разработчики. Я спроектировала выбор файлов, проверку и загрузку. Для каждого файла видно, на каком этапе он находится и возникла ли ошибка.</p>
+<p>Загружать шрифты могут редакторы, администраторы и владельцы. Использовать их может вся команда. После запуска запросы на ручную загрузку прекратились.</p>
+<a href="https://buildin.ai/share/510a3555-1c96-49e6-bd01-6022c1c13829">Подробнее о командных шрифтах ↗</a>
+</dialog>
+<dialog id="dating" aria-labelledby="dating-title">
+<form method="dialog"><button aria-label="Закрыть">×</button></form>
+<svg viewBox="0 0 260 180" aria-hidden="true">
+ <defs>
+  <linearGradient id="page" x2=".7" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+  <linearGradient id="fold" x2="1" y2="1"><stop stop-color="#b9d4ff"/><stop offset=".75" stop-color="#fff"/></linearGradient>
+ </defs>
+ <path fill="white" d="M42 50q1 14 15 15Q43 66 42 80 41 66 27 65 41 64 42 50m166 55q1 18 19 19-18 1-19 19-1-18-19-19 18-1 19-19"/>
+ <g transform="rotate(-9 130 90)">
+  <path fill="url(#page)" stroke="white" stroke-width="2" d="M93 22h49l37 37v86q0 12-12 12H93q-12 0-12-12V34q0-12 12-12Z"/>
+  <path fill="url(#fold)" d="M142 22v25q0 12 12 12h25Z"/>
+  <path d="M114 86v5m32-5v5m-24 6q8 10 16 0" fill="none" stroke="#284272" stroke-linecap="round" stroke-width="4"/>
+  <path d="M101 98h7m44 0h7" stroke="#ffbedb" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <path fill="#ff80aa" d="M201 48C166 28 196 15 201 30 213 17 232 38 201 48Z"/>
+</svg>
+<h2 id="dating-title">Тут появится кейс</h2>
+<p>Исследование сервиса знакомств</p>
+</dialog>
 <script>
 const avatar=document.querySelector('.avatar')
 const slot=document.querySelector('.portrait-slot')
@@ -201,10 +255,26 @@ for(const panel of document.querySelectorAll('.panel')){
   panel.addEventListener(type,()=>panel.classList.remove('framed'))
  }
 }
+const cases=[...document.querySelectorAll('.panel[aria-haspopup="dialog"]')]
+for(const link of cases){
+ const detail=document.querySelector(link.hash)
+ link.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+  event.preventDefault()
+  link.classList.remove('framed')
+  detail.showModal()
+ })
+ detail.addEventListener('click',event=>{
+  const r=detail.getBoundingClientRect()
+  if(event.target===detail&&(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom))detail.close()
+ })
+}
 const links=document.querySelectorAll('nav a')
 function showGroup(){
  document.querySelector('.panel.framed')?.classList.remove('framed')
  const selected=location.hash==='#hackathons'?1:0
+ const activeCase=cases.find(link=>link.hash===location.hash)
+ if(activeCase)document.querySelector(activeCase.hash).showModal()
  links.forEach((link,i)=>{
  link.setAttribute('aria-current',String(i===selected))
  document.querySelector(link.hash).hidden=i!==selected

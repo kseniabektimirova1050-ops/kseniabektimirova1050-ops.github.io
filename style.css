@@ -119,10 +119,46 @@ main{width:92%;max-width:1160px;margin:auto}
   right:15%;background-size:149% auto;background-position:right 22%;
   mask-image:linear-gradient(to left,transparent,#000 3%,#000 78%,transparent)
 }
-.metrikana{--bg:#0a0a0c;--image:url(metrikana.webp);--pos:left}
+.work{display:grid;gap:56px;min-width:0}
+.migration{--paper:#e9f2ff;--bg:radial-gradient(ellipse at 80% 15%,#e0d6ff,transparent 58%),linear-gradient(#c6deff,#e9f2ff)}
+.migration .panel:first-child .preview,.metrikana .preview{
+  display:flex;align-items:center;justify-content:center;container-type:inline-size
+}
+.migration .panel:first-child .preview:before,.metrikana .preview:before{content:none}
+.file-stack,.profile-art{
+  position:relative;width:26%;aspect-ratio: .86;background:white;border-radius:2.5cqw;
+  box-shadow:0 2cqw 4cqw #233a7b20,0 .25cqw .55cqw #22356312;
+  transform:rotate(-9deg);transition:transform .4s ease-out
+}
+.file-stack{padding:1.6cqw;display:grid;grid-template-rows:1fr auto;gap:1.6cqw}
+.file-stack span{font:500 2.4cqw/1.2 Golos;text-align:center}
+.file-stack i{
+  grid-row:1;border-radius:1.25cqw;
+  background:radial-gradient(circle at 70% 28%,#fff 9%,transparent 9.6%),
+    linear-gradient(145deg,transparent 54%,#3158ef 54.3%),
+    linear-gradient(35deg,#659afa 44%,transparent 44.3%),#c5eaff
+}
+.file-stack:last-child{transform:rotate(9deg)}
+.file-stack:last-child i{filter:hue-rotate(40deg)}
+.migration .preview svg,.metrikana .preview svg{
+  width:9%;padding:1.2%;margin:0 5%;border-radius:50%;background:white;color:#486df6;
+  box-shadow:0 1cqw 2.5cqw #364daf22;z-index:1
+}
+.metrikana{--paper:#fff1f6;--bg:radial-gradient(ellipse at 15% 10%,#e1d9ff,transparent 65%),linear-gradient(#ffd4e6,#fff1f6)}
+.profile-art{
+  aspect-ratio:.76;transform:translateX(4%) rotate(-12deg);
+  background:radial-gradient(circle at 50% 34%,#fff4de 18%,transparent 18.5%),
+    radial-gradient(ellipse 49% 45% at 50% 100%,#ff6e96 99%,transparent),linear-gradient(135deg,#ffdbb6,#ffacbe);
+  border:1.1cqw solid white
+}
+.profile-art+.profile-art{transform:translateX(-4%) rotate(12deg);background:radial-gradient(circle at 50% 34%,#e3eeff 18%,transparent 18.5%),radial-gradient(ellipse 49% 45% at 50% 100%,#765cde 99%,transparent),linear-gradient(145deg,#a8e2ff,#ad93ff)}
+.metrikana .preview svg{position:absolute;width:12%;padding:2.5%;color:#ff507f}
+@media(hover:hover){
+  .panel:hover .file-stack:first-child,.panel:hover .profile-art:first-child{transform:translateY(-3%) rotate(-5deg)}
+  .panel:hover .file-stack:last-child,.panel:hover .profile-art:nth-child(2){transform:translateY(-3%) rotate(5deg)}
+}
 .market{--bg:#093df2;--image:url(market.webp);--pos:left;--zoom:135%}
 .market .preview:before{background-position:left 34%}
-.metrikana .preview:before{background-size:136% auto;background-position:left 32%}
 .chatty{--bg:#ffbc56;--image:url(chatty.webp)}
 .caption{padding:26px 32px 32px}
 .spektr .caption{padding-top:8px}
@@ -172,7 +208,23 @@ header div>*:active,dialog button:active{background-color:var(--action-pressed)}
 footer{max-width:928px;padding:84px 0;font-size:var(--meta)}
 footer a:hover,dialog a{text-decoration:underline}
 dialog{border:0;border-radius:24px;padding:36px;width:min(92%,600px);line-height:1.4}
-dialog::backdrop{background:#0007}
+html:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);max-height:85dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#14284e55;backdrop-filter:blur(7px)}
+dialog h2{margin:12px 0 16px}
+dialog h3{margin:20px 0 6px;font-weight:500}
+dialog p,dialog small{color:#43516c}
+dialog small{font-size:var(--meta)}
+dialog button{background:#eef3fc;color:var(--ink)}
+#dating{width:min(90%,424px);padding:36px 20px 50px;text-align:center;background:radial-gradient(ellipse at 90% 50%,#ffe6f8,transparent 60%),linear-gradient(#a8ccff,#d8f7ff 54%,white)}
+#dating button{position:absolute;top:14px;right:14px;background:#ffffffa6}
+#dating svg{display:block;margin:0 auto;width:74%;filter:drop-shadow(0 13px 14px #465ea42b)}
+#dating h2{margin:16px 0 4px}
+#dating p{margin:0;font-size:var(--meta)}
+@media(prefers-reduced-motion:no-preference){
+  #dating[open] svg{animation:paper-float 3.6s ease-in-out infinite alternate}
+  @keyframes paper-float{to{transform:translateY(-7px) rotate(4deg)}}
+}
 dialog button{float:right;border-radius:50%;width:36px;height:36px;font-size:var(--heading)}
 dialog p{margin-bottom:16px}
 dialog a,footer a{color:var(--ink);overflow-wrap:anywhere}
