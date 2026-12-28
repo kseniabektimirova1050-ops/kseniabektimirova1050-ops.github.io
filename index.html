@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ксения Бектимирова — продуктовый дизайнер</title>
+<meta name="description" content="Проектирую инструменты для совместной работы. Проекты в Ростелекоме, Метрикане и на хакатонах.">
+<link rel="stylesheet" href="style.css?v=frame2">
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <filter id="fractal-noise-glass" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".12 .12" numOctaves="1" result="warp"/>
+    <feDisplacementMap in="SourceGraphic" in2="warp" scale="30" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="control-lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feImage id="lens-map" width="100%" height="100%" preserveAspectRatio="none" result="lens"/>
+    <feDisplacementMap in="SourceGraphic" in2="lens" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="portrait-glass" color-interpolation-filters="sRGB">
+    <!-- Replace the neutral backdrop with the same translucent white as the tabs. -->
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  14 0 0 0 -11.2" result="red"/>
+    <feColorMatrix in="SourceGraphic" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 14 0 -11.2"/>
+    <feComposite in2="red" operator="in" result="backdrop"/>
+    <feComposite in="SourceGraphic" in2="backdrop" operator="out" result="subject"/>
+    <feFlood style="flood-color:var(--tab-glass)"/>
+    <feComposite in2="backdrop" operator="in"/>
+    <feComposite in2="subject" operator="arithmetic" k2="1" k3="1"/>
+  </filter>
+</svg>
+<header>
+<a class="avatar" href="#top" aria-label="К началу страницы"><img class="portrait" src="ksenia-soft.webp" width="300" height="300" alt="Ксения Бектимирова"></a>
+<div><a id="cv" href="https://hirehi.ru/resume/brxlaep3qd" target="_blank" rel="noopener noreferrer" aria-label="Открыть резюме в новой вкладке">CV</a><a href="https://t.me/Kseniia_Bek" aria-label="Telegram">TG</a></div>
+</header>
+<main>
+<section class="intro">
+<div class="portrait-slot" aria-hidden="true"></div>
+<h1>Привет!<br>Я Ксения Бектимирова,</h1>
+<div class="role">продуктовый дизайнер</div>
+<div class="bio">
+<p>Проектирую инструменты для совместной работы. В Ростелекоме отвечаю за 90% интерфейса «Спектра» — графического редактора для ИТ-команд.</p>
+<ul><li>Ростелеком <span>июнь 24 – сейчас</span><img src="rt.webp" alt=""></li>
+<li>Метрикана <span>июль 23 – дек 23</span><img src="mt.webp" alt=""></li></ul>
+</div>
+</section>
+<nav aria-label="Проекты"><a href="#product">Продукт</a><a href="#hackathons">Хакатоны</a></nav>
+<section id="product" aria-label="Продукт">
+<article class="card spektr">
+<div class="origin"><img src="rt.webp" alt=""><strong>Ростелеком</strong>Продуктовый дизайнер<small>Июнь 2024 — сейчас</small></div>
+<a class="panel" href="https://buildin.ai/share/510a3555-1c96-49e6-bd01-6022c1c13829"><div class="preview" aria-hidden="true"></div>
+<div class="caption"><h2>Шрифты в «Спектре»</h2>
+<p>Раньше за каждым новым шрифтом приходилось обращаться к разработчикам. Я спроектировала загрузку шрифтов в библиотеку команды. Теперь дизайнеры добавляют их сами.</p></div></a></article>
+<article class="card metrikana">
+<div class="origin"><img src="mt.webp" alt=""><strong>Метрикана</strong>UX/UI-дизайнер<small>Июль — декабрь 2023</small></div>
+<a class="panel" href="https://buildin.ai/f3dac160-90aa-4162-ac1c-147dac759b4b"><div class="preview" aria-hidden="true"></div>
+<div class="caption"><h2>Сайт для клиента агентства</h2>
+<p>Разработала дизайн сайта для клиента UX-агентства «Метрикана». Заказчик выбрал мой вариант, и мы вместе с командой сверстали сайт на WordPress.</p></div></a></article>
+</section>
+<section id="hackathons" aria-label="Хакатоны">
+<article class="card market">
+<div class="origin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M8 4.3l9 5v4"/></svg><strong>Яндекс Маркет</strong>Хакатон<small>Мобильное приложение</small></div>
+<a class="panel" href="https://buildin.ai/aef75c33-afcc-46d7-b69c-a1bbe9f3ea0a"><div class="preview" aria-hidden="true"></div>
+<div class="caption"><h2>Выбор упаковки на складе</h2><p>На хакатоне мы придумали, как помочь сотрудникам склада выбрать упаковку для заказа. Подсказки появляются прямо на экране сборки.</p></div></a></article>
+<article class="card chatty">
+<div class="origin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></svg><strong>Chatty AI</strong>Хакатон<small>Мобильное приложение</small></div>
+<a class="panel" href="https://buildin.ai/4d3650fc-50f0-485c-9af2-8838b6d249e3"><div class="preview" aria-hidden="true"></div>
+<div class="caption"><h2>Голосовой помощник</h2><p>На хакатоне мы разработали концепцию приложения с голосовым помощником. С ним можно общаться голосом или в чате.</p></div></a></article>
+</section>
+</main>
+<footer>© Ксения Бектимирова, 2026 <a href="mailto:ksenia.bektimirova@yandex.ru">ksenia.bektimirova@yandex.ru</a></footer>
+<script>
+const avatar=document.querySelector('.avatar')
+const slot=document.querySelector('.portrait-slot')
+const header=document.querySelector('header')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+avatar.addEventListener('click',event=>{
+ if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return
+ event.preventDefault()
+ // Keep the selected project tab and let followScroll reverse the same path.
+ window.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'})
+})
+const mobile=matchMedia('(max-width:800px)')
+const wide=matchMedia('(min-width:1051px)')
+let startX,startY,ratio,travel,range,corner,frame,position,lastTime
+const clamp=t=>Math.max(0,Math.min(1,t))
+function smooth(value){
+ const t=clamp(value)
+ return t*t*(3-2*t)
+}
+function placeAvatar(){
+ const t=position/range
+ header.style.setProperty('--glass',smooth(position/90))
+ avatar.classList.toggle('docked',position>0)
+ // Follow the empty right margin first. Cross only in the header.
+ const lift=mobile.matches?1-(1-t)**2:smooth(t/.46)
+ const shrink=mobile.matches?lift:smooth(t/.39)
+ const turn=mobile.matches?lift:smooth((t-.19)/.26)
+ const slide=mobile.matches?0:smooth((t-.415)/.585)
+ const x=startX+(corner-startX)*turn-(corner+travel)*slide
+ const y=startY*(1-lift)
+ const scale=1+(ratio-1)*(1-shrink)
+ if(reduced.matches){
+   avatar.style.transform=scrollY>=range?'none':
+     'translate('+startX+'px,'+(startY-scrollY)+'px) scale('+ratio+')'
+   return
+ }
+ avatar.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')'
+}
+// Smooth discrete mouse-wheel steps independently of the display refresh rate.
+function followScroll(now){
+ frame=0
+ const goal=clamp(scrollY/range)*range
+ const dt=Math.min(48,now-lastTime)
+ lastTime=now
+ position+=(goal-position)*(1-Math.exp(-dt/75))
+ // Keep the bottom of the mobile portrait above the rising heading.
+ if(mobile.matches) position=Math.max(position,range*(1-Math.sqrt(1-goal/range)))
+ if(reduced.matches || Math.abs(goal-position)<.1) position=goal
+ else frame=requestAnimationFrame(followScroll)
+ placeAvatar()
+}
+function measureAvatar(){
+ cancelAnimationFrame(frame)
+ frame=0
+ const source=slot.getBoundingClientRect()
+ const target=header.getBoundingClientRect()
+ const size=avatar.offsetWidth
+ startX=source.left+source.width/2-target.left-size/2
+ startY=source.top+scrollY+source.height/2-avatar.offsetTop-avatar.offsetHeight/2
+ ratio=source.width/size
+ travel=wide.matches&&!reduced.matches?Math.min(170,innerWidth*.45-400):0
+ corner=mobile.matches?0:Math.min(startX-42,target.width-110-size-18)
+ range=mobile.matches?144:520
+ position=clamp(scrollY/range)*range
+ placeAvatar()
+}
+addEventListener('scroll',()=>{
+ if(frame)return
+ lastTime=performance.now()
+ frame=requestAnimationFrame(followScroll)
+},{passive:true})
+addEventListener('resize',measureAvatar)
+addEventListener('pageshow',measureAvatar)
+reduced.addEventListener('change',measureAvatar)
+measureAvatar()
+// Map the inward normal of each rounded edge to the displacement channels.
+function prepareLens(){
+ const controls=header.querySelector('div')
+ const key=controls.querySelector('#cv')
+ const w=key.offsetWidth,h=key.offsetHeight,r=parseFloat(getComputedStyle(key).borderRadius)
+ const canvas=document.createElement('canvas')
+ canvas.width=w*2
+ canvas.height=h*2
+ const ctx=canvas.getContext('2d')
+ if(!ctx)return
+ const map=ctx.createImageData(w*2,h*2)
+ for(let i=0;i<map.data.length;i+=4){
+   const x=(i/4%canvas.width+.5)/2,y=(Math.floor(i/4/canvas.width)+.5)/2
+   const dx=Math.min(w-r,Math.max(r,x))-x,dy=Math.min(h-r,Math.max(r,y))-y
+   const length=Math.hypot(dx,dy)
+   const bend=length?125*smooth((length-r+6)/6)/length:0
+   map.data[i]=128+dx*bend
+   map.data[i+1]=128+dy*bend
+   map.data[i+3]=255
+ }
+ ctx.putImageData(map,0,0)
+ const lens=document.querySelector('#lens-map')
+ lens.setAttribute('href',canvas.toDataURL())
+ controls.classList.add('lens')
+}
+if(CSS.supports('backdrop-filter','url(#control-lens)'))prepareLens()
+for(const control of document.querySelectorAll('header div > *')){
+ const target=control
+ function followLight(event){
+   if(reduced.matches||event.pointerType!=='mouse')return
+   const box=control.getBoundingClientRect()
+   control.style.setProperty('--light-x',100*clamp((event.clientX-box.left)/box.width)+'%')
+   control.style.setProperty('--light-y',100*clamp((event.clientY-box.top)/box.height)+'%')
+ }
+ target.addEventListener('pointerenter',event=>{
+   if(event.pointerType!=='mouse')return
+   followLight(event)
+   control.classList.add('over')
+ })
+ target.addEventListener('pointermove',followLight)
+ target.addEventListener('pointerleave',()=>control.classList.remove('over'))
+}
+for(const panel of document.querySelectorAll('.panel')){
+ const frame=document.createElement('span')
+ frame.className='case-frame'
+ frame.setAttribute('aria-hidden','true')
+ frame.innerHTML='<span>Смотреть кейс</span><i></i><i></i><i></i><i></i>'
+ panel.append(frame)
+ panel.addEventListener('pointerenter',event=>{
+  if(event.pointerType!=='mouse')return
+  const box=panel.getBoundingClientRect()
+  frame.style.transformOrigin=(event.clientX-box.left+5)+'px '+(event.clientY-box.top+5)+'px'
+  panel.classList.add('framed')
+ })
+ for(const type of ['pointerleave','pointercancel','dragstart']){
+  panel.addEventListener(type,()=>panel.classList.remove('framed'))
+ }
+}
+const links=document.querySelectorAll('nav a')
+function showGroup(){
+ document.querySelector('.panel.framed')?.classList.remove('framed')
+ const selected=location.hash==='#hackathons'?1:0
+ links.forEach((link,i)=>{
+ link.setAttribute('aria-current',String(i===selected))
+ document.querySelector(link.hash).hidden=i!==selected
+ })
+}
+links.forEach(link=>link.onclick=e=>{
+ e.preventDefault()
+ if(location.hash!==link.hash)history.pushState(null,'',link.hash)
+ showGroup()
+})
+window.addEventListener('popstate',showGroup)
+showGroup()
+</script>
+</body></html>
