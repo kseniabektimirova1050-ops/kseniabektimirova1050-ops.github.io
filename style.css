@@ -114,10 +114,16 @@ main{width:92%;max-width:1160px;margin:auto}
 .chatty{--paper:#fff5e6}
 .preview{border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0;position:relative;overflow:hidden;aspect-ratio:1.74;background:var(--bg)}
 .preview:before{content:"";position:absolute;inset:0;background:var(--image) var(--pos,right) center/var(--zoom,155%) auto no-repeat}
-.spektr{--bg:#efeffb;--image:url(spektr.webp)}
+.spektr{--bg:radial-gradient(ellipse at 80% 10%,#dcd5ff,transparent 63%),linear-gradient(#d7eaff,#efeffb)}
 .spektr .preview:before{
-  right:15%;background-size:149% auto;background-position:right 22%;
-  mask-image:linear-gradient(to left,transparent,#000 3%,#000 78%,transparent)
+  inset:10% 11% 10% 6%;border-radius:12px;
+  background:white url(team-fonts.png) left top/142% auto no-repeat;
+  box-shadow:0 12px 34px #20264d1a,0 2px 5px #20264d0d
+}
+.spektr .preview:after{
+  content:"";position:absolute;width:44%;right:3%;top:51%;translate:0 -50%;
+  aspect-ratio:1160/1016;background:url(font-upload.png) left center/336.55% auto no-repeat;
+  filter:drop-shadow(0 10px 20px #151a3d24)
 }
 .work{display:grid;gap:56px;min-width:0}
 .migration{--paper:#e9f2ff;--bg:radial-gradient(ellipse at 80% 15%,#e0d6ff,transparent 58%),linear-gradient(#c6deff,#e9f2ff)}
@@ -255,7 +261,8 @@ nav{margin:30px auto}
 .origin img,.origin svg{grid-row:1/4;margin:0}
 .panel{border-radius:18px}
 .preview{aspect-ratio:1.38;--zoom:160%}
-.spektr .preview:before{right:11%;background-size:165% auto}
+.spektr .preview:before{inset:10% 10% 14% 5%;background-size:182% auto;border-radius:8px}
+.spektr .preview:after{width:54%;top:56%;right:2%}
 .caption{padding:18px 20px 22px}
 footer{flex-direction:column-reverse;gap:12px;padding:42px 0}
 dialog{padding:23px}
